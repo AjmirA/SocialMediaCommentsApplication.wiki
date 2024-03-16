@@ -33,4 +33,7 @@
 Total Data per Hour:
 Total Data per Hour = (200MB * 1000) ≈ 200 GB per hour.
  hour.
+
+### HLD:
+
 ![SocialMediaComments HLD drawio](https://github.com/AjmirA/SocialMediaCommentsApplication/assets/51353790/93e77c9f-7467-4f54-95b9-69506353a384)
