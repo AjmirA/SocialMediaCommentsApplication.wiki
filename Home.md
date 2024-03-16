@@ -1,3 +1,5 @@
+
+![SocialMediaComments HLD drawio](https://github.com/AjmirA/SocialMediaCommentsApplication/assets/51353790/93e77c9f-7467-4f54-95b9-69506353a384)
 ## Functional Requirements:
 Add Comments: Users should be able to add comments to posts.
 Add Likes/Dislikes: Users should be able to like or dislike comments.
