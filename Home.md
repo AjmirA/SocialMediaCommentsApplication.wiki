@@ -16,26 +16,21 @@
 
 ## Estimates:
 ### Transactions Per Second (TPS):
-Comments per Post: 1000 comments per post.
-Levels of Nesting: Each comment has 100 levels of nesting.
-Calculate Concurrent Connections:  To estimate the number of concurrent connections the server needs to handle at peak load.
-Assuming a reasonable average response time of 100 milliseconds (0.1 seconds), the number of concurrent connections can be calculated as:
-Concurrent Connections = TPS * Response Time = 6000 * 0.1 = 600.
+* Comments per Post: 1000 comments per post.
+* Levels of Nesting: Each comment has 100 levels of nesting.
+* Calculate Concurrent Connections:  To estimate the number of concurrent connections the server needs to handle at peak load.
+* Assuming a reasonable average response time of 100 milliseconds (0.1 seconds), the number of concurrent connections can be calculated as:
+* Concurrent Connections = TPS * Response Time = 6000 * 0.1 = 600.
+
 ### Database Capacity:
-Comment Size: Assuming an average comment size of 1KB.
-
-Comments per Post: 1000 comments per post.
-
-Levels of Nesting: Each comment has 100 levels of nesting.
-
-Total Data per Post:
-
-Total Data per Post = (1KB * 1000 * 100) ≈ 100 MB for comments alone.
-Considering associated likes/dislikes and replies, let's assume the total data per post to be around 200 MB.
-Posts per Hour: Assuming 1000 posts per hour.
+* Comment Size: Assuming an average comment size of 1KB.
+* Comments per Post: 1000 comments per post.
+* Levels of Nesting: Each comment has 100 levels of nesting.
+* Total Data per Post = (1KB * 1000 * 100) ≈ 100 MB for comments alone.
+* Considering associated likes/dislikes and replies, let's assume the total data per post to be around 200 MB.
+* Posts per Hour: Assuming 1000 posts per hour.
 
 Total Data per Hour:
-
 Total Data per Hour = (200MB * 1000) ≈ 200 GB per hour.
-
+ hour.
 ![SocialMediaComments HLD drawio](https://github.com/AjmirA/SocialMediaCommentsApplication/assets/51353790/93e77c9f-7467-4f54-95b9-69506353a384)
